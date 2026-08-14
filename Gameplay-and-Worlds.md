@@ -1,52 +1,130 @@
 # Gameplay and Worlds
 
-Blockiverse VR is a ruleset-defined voxel survival and creative game. Existing temporary validation worlds, reduced starter registries, and old temporary block/item names are migration inputs only.
+Every Blockiverse VR world is generated from a seed, shaped by the options you pick on the New World screen, and saved on your headset. This page covers the two game modes, the world presets, how seeds and saves work, the day/night cycle and weather, and the creative toolset. For the New World screen walkthrough, see [[Getting Started|Getting-Started]]; for the button mapping, see [[Controls|Controls]].
 
-## Target Platform
+## Two Ways to Play
 
-| Area | Target |
-|---|---|
-| Primary devices | Meta Quest 3, Meta Quest 3S |
-| Input | Quest Touch controllers |
-| Engine | Unity 6 |
-| Rendering | URP with original Quest-readable voxel art |
-| Multiplayer | Local LAN host-authoritative co-op first |
-| Voice | Meta Quest party chat, no in-app voice chat |
+You choose a world's game mode when you create it — the mode is part of the world.
 
-Unsupported initially: hand-tracking-only mode, non-VR desktop mode, mobile, and PC VR.
+| | Creative | Survival |
+|---|---|---|
+| **Blocks** | Unlimited, straight from the full catalog | Mined, gathered, and crafted |
+| **Breaking** | Instant | Takes time and the right tool |
+| **Health, hunger, thirst** | You're immune — vitals never drop | Very much your problem |
+| **Movement** | Walking, plus flight | Walking (and sprinting, while your stamina lasts) |
+| **Extras** | Region tools, spawners, time and weather controls | Crafting stations, farming, structures with loot |
 
-## Game Modes
+### Creative Mode
 
-- **Survival** - mining, tools, inventory, crafting, stations, farming, containers, survival stats, environment effects, structures, vegetation, and save/load.
-- **Creative** - ruleset-defined creative catalog, placement/removal, world tools, safe world editing, menu flows, and save support.
+Creative mode is for building. Every block in the game is available in unlimited supply from the block catalog, blocks break instantly with no tool required, nothing can hurt you, and you can fly — double-tap jump to toggle flight (see [[Controls|Controls]]). Creative worlds also unlock the Creative Tools screen and the catalog browser described below.
+
+### Survival Mode
+
+Survival mode makes you earn every block: mine with the right tool, manage health, hunger, thirst, and stamina, craft your way up the tool ladder, farm, and explore for loot. The whole loop has its own page — see the [[Survival Guide|Survival-Guide]].
+
+A couple of boundaries between the modes:
+
+- Survival worlds require the **Survival Terrain** preset — the Flat Builder and Void Builder presets are creative-only building canvases.
+- LAN co-op plays in its own shared world, which runs in survival mode — see [[Multiplayer|Multiplayer]].
 
 ## World Presets
 
-| Preset | Purpose |
+The **World Preset** selector on the New World screen decides what kind of world is generated:
+
+| Preset | What You Get |
 |---|---|
-| `survival_terrain` | Primary survival world with terrain, caves, resources, vegetation, structures, day/night, weather, and persistence. |
-| `flat_builder` | Creative-friendly flat world with canonical block/item catalog. |
-| `void_builder` | Empty construction space with safety bounds and explicit spawn platform. |
+| **Survival Terrain** | The full generated world: seven biomes (Meadow, Pinewild, Wetland, Drybrush, Dunes, Tundra, Highlands), caves, lakes and seas, ore veins, vegetation, and rare structures. The only preset survival worlds can use — and a great creative canvas too, if you want scenery. |
+| **Flat Builder** | A perfectly flat meadow: a turf surface over a few layers of soil with stone beneath. No caves, no water, no plants — just a clean slate. Creative only. |
+| **Void Builder** | Open sky and a 16×16 stone platform at spawn. Nothing else generates (though weather still rolls through). Creative only. |
 
-## Canonical Systems
+Worlds are bounded, not infinite: **Small** is 128×128 blocks and **Medium** is 192×192. Survival Terrain worlds are 128 blocks tall; the Flat Builder and Void Builder canvases are 64.
 
-The canonical rulesets define:
+## Seeds: Same Seed, Same World
 
-- Survival resources, tools, inventory, crafting, stations, containers, farming, and progression.
-- Creative placement/removal, inventory, editing, world tools, and multiplayer permissions.
-- Quest-readable survival/crafting menus.
-- Save/load schema, migrations, compatibility, integrity, and repair.
-- Day/night, lighting, temperature, clouds, weather, fog, snow, ice, and gameplay hooks.
-- Biome vegetation, trees, plants, regrowth, decay, harvest, and save hooks.
-- Structure generation, templates, placement, loot, roads, paths, degradation, and persistence.
-- LAN multiplayer networking, authority, commands, sync, reconnect, roles, and cloud-private-world upgrade path.
-- Audio, haptics, VFX, ambience, accessibility, performance budgets, and acceptance criteria.
+Every world is built from its seed, and generation is fully deterministic:
 
-## Source Links
+- The New World screen fills in a fresh random seed each time. Keep it, or enter your own.
+- A number is used exactly as typed (the headset number pad opens for numeric seeds). Any other text — a name, a phrase — is turned into a number in a stable way, so `my cozy valley` builds the same world on every headset, every time.
+- The **same seed with the same world size and preset always produces the same world**, down to the biomes, caves, ores, plants, and structures. Found a great world? Share the seed with a friend and they can generate it themselves.
 
-- [`docs/rulesets/voxel_survival_ruleset.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/docs/rulesets/voxel_survival_ruleset.md)
-- [`docs/rulesets/voxel_creative_ruleset.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/docs/rulesets/voxel_creative_ruleset.md)
-- [`docs/rulesets/voxel_survival_menus.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/docs/rulesets/voxel_survival_menus.md)
-- [`docs/rulesets/voxel_save_versioning_schema.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/docs/rulesets/voxel_save_versioning_schema.md)
-- [`docs/rulesets/voxel_multiplayer_networking_ruleset.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/docs/rulesets/voxel_multiplayer_networking_ruleset.md)
-- [`docs/rulesets/voxel_world_environment_effects.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/docs/rulesets/voxel_world_environment_effects.md)
+Rumor has it at least one special seed generates a world of its own. Happy hunting.
+
+## Texture Sets
+
+Each world has a block art style, picked on the New World screen:
+
+- **Enhanced** (the default)
+- **AI Simplified**
+- **AI**
+- **Original**
+
+The texture set is saved with the world, so it looks the same every time you load it.
+
+## Day and Night
+
+A full day/night cycle lasts **20 real-world minutes**. The sun rises on one horizon, arcs overhead, and sets on the opposite horizon; nights get properly dark, which is where campfires, torchbuds, and lumen lamps come in — light-giving blocks cast real light. The soundtrack follows the clock too, with different music for day, night, and the deep caves.
+
+In creative worlds, you don't have to wait for sunrise — the Creative Tools screen can set the time of day directly, speed the cycle up or slow it down, or pause it entirely.
+
+## Weather
+
+Weather shifts on its own as you play, moving between ten conditions: Clear, Partly Cloudy, Overcast, Light Rain, Heavy Rain, Thunderstorm, Light Snow, Heavy Snow, Blizzard, and Fog.
+
+Weather isn't just scenery:
+
+- Cloud cover, rain, and storms dim the world and thicken the fog.
+- Thunderstorms throw down real lightning strikes that scorch what they hit — turf chars and foliage burns away.
+- In the tundra, snowfall piles up a snow layer on open ground, and it melts away again under clear skies.
+
+In creative worlds, the Creative Tools screen lets you cycle the weather through every condition on demand.
+
+## Your Worlds and Saves
+
+Worlds are saved on your headset as named slots, and saving mostly takes care of itself:
+
+- A world is saved to disk the moment you create it.
+- While you play, the game **autosaves every 5 minutes** (hosted multiplayer worlds autosave on the same schedule).
+- **Save Game** in the pause menu saves on demand, and **Return to Title** saves before leaving the world.
+
+A save remembers far more than your blocks: where you were standing and facing, your health, hunger, thirst, and stamina, your inventory, the time of day and the exact weather, growing saplings and crops, and even a kiln or forge mid-craft — everything picks up right where you left off. Saves only record what you've changed, and the rest of the world is rebuilt from the seed, so even big worlds stay small on disk.
+
+From the title menu:
+
+- **Continue** jumps into your most recently played world.
+- **Load World** lists every save. Pick one to load it, or open **Details** to see its info and **Play**, **Rename**, **Duplicate**, or **Delete** it. Deleting asks you to confirm — it can't be undone.
+
+One pre-release caveat: the save format is still evolving, and worlds saved by older alpha builds may fail to load in newer ones. See [[Known Issues and Support|Known-Issues-and-Support]].
+
+## Creative Tools
+
+In a creative world, the pause menu's **Creative Tools** screen is your heavy machinery. Everything here works on the block you're aiming at with your dominant hand.
+
+### Region Tools
+
+Mark two corners — **A** and **B** — by aiming at blocks, and the region between them becomes your selection:
+
+- **Fill** the region with your selected block, **Replace** one block type with another, or **Delete** the region entirely (each up to 32,768 blocks at a time).
+- **Copy** a region (up to 65,536 blocks) and **Paste** it wherever you're aiming — great for repeating builds.
+- **Undo** and **Redo** step back and forward through your last 50 region edits.
+
+Region tools work in single-player creative worlds only — they're disabled during LAN sessions.
+
+### Spawners and Pick Block
+
+- **Spawn Tree** grows a tree at the spot you're aiming at.
+- **Spawn Ruin** drops a generated structure there.
+- **Pick Block** puts the block you're aiming at straight into your hand — the fastest way to match an existing build.
+
+### Environment Controls
+
+Sliders and buttons for the world itself: set the time of day, speed up or slow down the day cycle, pause and resume it, and cycle the weather through every condition.
+
+## Browsing the Block Catalog
+
+In a creative world, the blocks menu on your support-hand grip opens the **catalog browser** — your palette for the whole game:
+
+- **Categories** group every block — terrain, stone, wood, foliage, crops, saplings, ores, minerals, crafted blocks, lighting, storage, stations, fluids, and more. Cycle through them with the arrows.
+- Each category shows a **3×4 grid** of blocks, with pages for the bigger categories.
+- **Search** by name — the search field raises the headset keyboard.
+
+Picking a block selects it in your hand, in unlimited supply — aim and place. If you want to wander without accidentally editing the world, toggle block editing off (see [[Controls|Controls]]).

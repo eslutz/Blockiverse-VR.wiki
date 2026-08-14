@@ -1,45 +1,37 @@
 # Blockiverse VR
 
-Blockiverse VR is a Quest-first VR voxel sandbox for Meta Quest 3 and Meta Quest 3S. The project goal is a comfortable, controller-driven voxel game with creative building, survival crafting, ruleset-defined worlds, local LAN co-op, original art/audio, and a release path through Meta release channels and the Meta Horizon Store / Early Access.
-
-## Project Principles
-
-- Treat the committed execution plan and rulesets as the source of truth.
-- Build for Meta Quest 3 / Quest 3S first.
-- Preserve comfort: teleport, snap turn, height reset, readable VR menus, and no forced smooth locomotion.
-- Use original names, textures, sounds, UI, structures, vegetation, creatures, and branding.
-- Keep single-player and local LAN multiplayer reliable before promoting cloud private worlds.
-- Use Meta Quest party chat for voice; do not add in-app voice chat unless the roadmap and rulesets change.
-- Keep `main` protected and releasable; use short-lived branches and pull requests.
+Blockiverse VR is a voxel sandbox built for Meta Quest 3 and Meta Quest 3S. Reach out, break blocks, and stack them back together to shape a world of your own — solo, or with a friend over your local network. Every world is generated from a seed, saved on your headset, and yours to build in creative mode or survive in survival mode.
 
 ## Current Status
 
-Blockiverse VR is in active development. The repository contains the Unity 6 Quest project, canonical rulesets, local validation scripts, generated original assets/audio, store-readiness notes, and GitHub Actions for repository checks, release APK packaging, store-candidate validation, and website deployment.
+Blockiverse VR is **pre-release** and under active development. It is not yet available on the Meta Horizon Store — test builds are distributed through the **Meta alpha channel**, so you need an invite to the alpha to play right now.
 
-The public website is [blockiversevr.com](https://blockiversevr.com). Community questions, ideas, and feedback live in [GitHub Discussions](https://github.com/eslutz/Blockiverse-VR/discussions).
+Because the game changes from build to build, this wiki always describes the **current development build**. If something here doesn't match what you see in your headset, check [[Known Issues and Support|Known-Issues-and-Support]].
+
+## Headline Features
+
+- **Two ways to play.** Creative mode gives you the full block catalog, flight, region tools (fill, replace, copy/paste with undo and redo), and direct control over time of day and weather. Survival mode makes you earn it: mine with the right tool, craft your way up the tool ladder, and keep yourself fed, watered, and alive.
+- **Living generated worlds.** Seven biomes — from meadows and pinewilds to dunes and tundra — with caves, lakes and seas, flowing water, rare structures to discover, a full day/night cycle, and weather that leaves a mark: lightning scorches the ground and snow piles up in the tundra.
+- **Survival with teeth.** Health, hunger, thirst, and stamina to manage; farming and food to sustain you; crafting stations like the build table, kiln, and forge; and fiery emberflow deep underground that burns what it touches.
+- **Worlds your way.** Create worlds from a custom seed with your choice of size, difficulty, world preset (Survival Terrain, Flat Builder, or Void Builder), and texture set. Your progress autosaves every 5 minutes.
+- **Two-player LAN co-op.** Host your world and have a friend on the same network join by entering your address. Voice chat happens through Meta Quest party chat — see [[Multiplayer|Multiplayer]].
+- **Comfort first.** Snap turning and a motion vignette on by default, teleport movement whenever you want it, menus that live in the world around you, a comfort settings menu, and full left/right-handed controller swapping.
+- **Original everything.** All block art, sounds, and music are original — including a generated soundtrack that follows you from menu to daylight to night to the deep caves.
 
 ## Wiki Pages
 
-- [[Getting Started|Getting-Started]]
-- [[Gameplay and Worlds|Gameplay-and-Worlds]]
-- [[Game Design and Rulesets|Game-Design-and-Rulesets]]
-- [[Architecture|Architecture]]
-- [[Roadmap|Roadmap]]
-- [[Testing and Verification|Testing-and-Verification]]
-- [[Art Direction|Art-Direction]]
-- [[Release and Store Readiness|Release-and-Store-Readiness]]
-- [[Privacy Policy|Privacy-Policy]]
-- [[Support|Support]]
-- [[Contributing|Contributing]]
-- [[Discussions|Discussions]]
+| Page | What's There |
+|---|---|
+| [[Getting Started\|Getting-Started]] | Installing from the alpha channel, first launch, and creating your first world |
+| [[Controls\|Controls]] | The full controller mapping, handedness swap, and movement options |
+| [[Gameplay and Worlds\|Gameplay-and-Worlds]] | Game modes, world creation options, biomes, and creative tools |
+| [[Survival Guide\|Survival-Guide]] | Staying alive: vitals, mining, crafting, farming, and progression |
+| [[Multiplayer\|Multiplayer]] | Hosting and joining LAN co-op sessions, and how voice chat works |
+| [[Known Issues and Support\|Known-Issues-and-Support]] | Current limitations, workarounds, and how to get help |
+| [[Privacy Policy\|Privacy-Policy]] | What data the game does and doesn't collect |
 
-## Source Documents
+## Community and Links
 
-The source repository remains the authority for implementation details:
-
-- [`README.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/README.md) - compact project summary.
-- [`AGENTS.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/AGENTS.md) / [`CLAUDE.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/CLAUDE.md) - maintainer and agent workflow policy.
-- [`docs/roadmap/blockiverse_vr_execution_plan.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/docs/roadmap/blockiverse_vr_execution_plan.md) - canonical milestone and phase plan.
-- [`docs/rulesets/`](https://github.com/eslutz/Blockiverse-VR/tree/main/docs/rulesets) - canonical gameplay, save, menu, multiplayer, environment, structure, vegetation, audio/VFX, and known-good rulesets.
-- [`docs/adr/`](https://github.com/eslutz/Blockiverse-VR/tree/main/docs/adr) - accepted architecture decisions.
-- [`CHANGELOG.md`](https://github.com/eslutz/Blockiverse-VR/blob/main/CHANGELOG.md) - completed work log.
+- Website: [blockiversevr.com](https://blockiversevr.com)
+- Questions, ideas, and feedback: [GitHub Discussions](https://github.com/eslutz/Blockiverse-VR/discussions)
+- Source repository: [eslutz/Blockiverse-VR](https://github.com/eslutz/Blockiverse-VR)

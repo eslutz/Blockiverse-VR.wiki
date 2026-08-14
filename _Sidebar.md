@@ -1,22 +1,14 @@
-### Blockiverse VR
+**[[Blockiverse VR|Home]]**
 
-**[Home](Home)**
+**Play**
 
-**Project**
-- [Getting Started](Getting-Started)
-- [Gameplay and Worlds](Gameplay-and-Worlds)
-- [Game Design and Rulesets](Game-Design-and-Rulesets)
-- [Architecture](Architecture)
-- [Roadmap](Roadmap)
+- [[Getting Started|Getting-Started]]
+- [[Controls|Controls]]
+- [[Gameplay and Worlds|Gameplay-and-Worlds]]
+- [[Survival Guide|Survival-Guide]]
+- [[Multiplayer|Multiplayer]]
 
-**Operations**
-- [Testing and Verification](Testing-and-Verification)
-- [Art Direction](Art-Direction)
-- [Release and Store Readiness](Release-and-Store-Readiness)
-- [Privacy Policy](Privacy-Policy)
-- [Support](Support)
-- [Contributing](Contributing)
-- [Discussions](Discussions)
+**Help**
 
----
-[Website](https://blockiversevr.com) · [Repository](https://github.com/eslutz/Blockiverse-VR) · [Discussions](https://github.com/eslutz/Blockiverse-VR/discussions)
+- [[Known Issues and Support|Known-Issues-and-Support]]
+- [[Privacy Policy|Privacy-Policy]]

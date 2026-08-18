@@ -58,6 +58,8 @@ Flight is part of Creative mode — see [[Gameplay and Worlds|Gameplay-and-World
 
 - **Pause** — press the Menu button (on your left controller). Inside menus, the same button goes back one screen.
 - **Point and click** — menus float in the world around you; aim your dominant hand's pointer ray at a button and pull the trigger to press it. Sliders, toggles, and scrolling all work the same way.
+- **Menus move with you** — while you're in a world, the pause menu, inventory, and settings open in front of you and stay there as you glance around; turn well past them or walk off, and they glide back into view. You can keep moving with a menu open. In single-player, the world pauses while a menu is up; in a LAN game the shared world keeps running for everyone.
+- **Title menus stay put** — on the title screen the menus are fixed near your spawn point in the mini-world, so you can explore and come back to them.
 - **Blocks menu** — squeeze the support grip. In Creative mode this opens the full block catalog: cycle categories, pick from a paged grid, or search blocks by name.
 
 ## Typing

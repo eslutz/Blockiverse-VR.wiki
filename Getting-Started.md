@@ -33,7 +33,7 @@ The first time you put the headset on and start Blockiverse VR:
 1. **A Blockiverse splash screen** shows while the game loads.
 2. **The comfort settings panel** opens first, so you can pick your movement style, turning style, and handedness before you ever move. Everything here can be changed later — see [Comfort Settings](#comfort-settings) below.
 3. **A controller map popup** follows, showing what every button on your controllers does. Close it with the Close button (or by pointing at Close and pulling the trigger). The same map is always available under **Settings → Controls**, and the full breakdown lives on the [[Controls|Controls]] page.
-4. **The title menu** appears, floating over a small generated voxel world you can look around in while you decide what to do.
+4. **The title menu** appears in front of you over a small generated voxel world you can walk around in while you decide what to do. The title menus stay put — they stand at a fixed spot near where you spawn, like a sign, so you can wander the mini-world freely and turn back to them whenever you're ready.
 
 The comfort panel and controller map only appear automatically on that first launch. After that, the game goes straight to the title menu.
 

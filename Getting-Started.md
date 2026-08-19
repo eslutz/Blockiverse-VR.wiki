@@ -97,8 +97,10 @@ VR comfort is personal, so Blockiverse VR shows you these options before you eve
 
 **Player view**
 
-- **Eye Height** and **Reset Height** adjust or re-center your standing height.
+- **Use My Real Height** switches from the standard player size (everyone is two blocks tall, one block crouched) to your own tracked height, so tall players have to duck or crouch where shorter players walk straight through.
+- **Reset Height** re-centers your standing height.
 - **UI Scale** makes the menus larger or smaller.
+- **Use My Real Height** (off by default) changes how big you are in the world. Off, everyone is the same size — two blocks tall standing, one block crouched — so the same gaps fit every player. On, your real height decides where you fit: if you're tall you'll need to duck or crouch to get through spaces a shorter player walks straight into.
 
 The Settings menu also has an **Audio** panel (volume sliders for effects, UI, weather, and music, plus haptic strength, mute, and reduced-flash and reduced-particle options) and the read-only **Controls** reference.
 

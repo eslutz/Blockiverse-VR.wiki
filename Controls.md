@@ -23,7 +23,8 @@ Blockiverse VR is played with both Quest Touch controllers, and every control ha
 - **Walk** — push the support stick in any direction.
 - **Sprint** — click the support stick. A quick click toggles sprint on or off; press and hold the click to sprint only while you're holding it.
 - **Jump** — press the dominant primary button (the bottom face button on that controller).
-- **Crouch** — click the dominant stick.
+- **Crouch** — click the dominant stick. A quick click toggles crouch on or off; press and hold to crouch only while you're holding it (the same pattern as sprint). Crouching shrinks you to one block tall, so you can get through one-block gaps, and lowers your view to match.
+- **How tall am I?** By default every player is the same size — two blocks standing, one block crouched — so the same openings fit everyone. Turn on **Settings → Comfort → Use My Real Height** to play at your actual height instead: tall players then have to duck or crouch where shorter players walk right through.
 
 ## Looking and Turning
 

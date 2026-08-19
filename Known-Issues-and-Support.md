@@ -19,6 +19,8 @@ Highlights from the latest test builds:
 
 - **Menus are much more stable on Quest.** All menus were rebuilt as in-world panels, fixing a string of display and interaction problems — including the controller menu ray misbehaving and typing on the system keyboard landing in the wrong field.
 - **The pause menu behaves again.** The Creative Tools entry opens its screen once more, and Return to Title now saves your world and takes you back to the title screen instead of closing the game.
+- **Night is no longer pitch black, and lights actually light.** Earlier test builds rendered night at a few percent of daylight and placed torches and lamps gave off no light at all. There is now a moon with an eight-day phase cycle, Glowwicks and Lumen Lamps cast real pools of light, light stops at walls and the ground instead of shining through them, caves and sealed rooms are genuinely dark, and the sun, moon, and nearby placed lights cast shadows. See [[Gameplay and Worlds|Gameplay-and-Worlds]] under *Light and Dark*.
+- **Lumen Quartz and Staropal glow.** The natural cave crystals now give off light, as they were always meant to.
 
 If you hit something this list says is fixed, please report it — that's exactly what pre-release testing is for.
 

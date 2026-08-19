@@ -72,8 +72,22 @@ Some starter recipes to get you going, craftable anywhere with no station:
 - **Fiber Cord ×2** — from **Reed Fiber ×3**. Cut Reedgrass in wetlands for fiber.
 - **Build Table ×1** — from **Work Plank ×8 + Fiber Cord ×2**. Place it to unlock the full crafting catalog.
 - **Campfire ×1** — from **Surface Pebbles ×4 + Stout Pole ×3 + Resin Knot ×1**. Cooking, boiling, light, and warmth.
+- **Glowwick ×4** — from **Stout Pole ×1 + Embercoal ×1 + Fiber Cord ×1**. Your basic placeable torch: plant one and it lights the area around it. Get these made before your first night underground.
 
 From there the recipe book takes over — tools, stations, storage, lights, doors, food, and the whole metal ladder up to Starforged gear. Some crafts hand containers back: cooking with a filled bucket returns the empty bucket instead of eating it.
+
+## Lights
+
+Darkness is a real hazard underground and at night, so lights are part of the survival kit:
+
+| Light | Made | Notes |
+| --- | --- | --- |
+| **Glowwick** | ×4 by hand — Stout Pole ×1, Embercoal ×1, Fiber Cord ×1 | Everyday torch. Reaches about nine blocks. |
+| **Campfire** | ×1 by hand — Surface Pebbles ×4, Stout Pole ×3, Resin Knot ×1 | Brighter than a Glowwick, but needs fuel to stay lit and burns you if you stand in it. |
+| **Lumen Lamp** | ×2 at the Build Table — Lumen Crystal ×1, Glass Shard ×2, Sunmetal Bar ×1 | Strong, permanent, and solid — build it into walls and ceilings. Reaches about fourteen blocks. |
+| **Spark Flare** | ×3 at the Build Table — Spark Niter ×1, Reed Fiber ×1, Embercoal ×1 | The brightest light in the game, but it burns out after about 45 seconds. For emergencies. |
+
+Light stops at solid blocks — a torch on the other side of a wall won't help you — and the nearest light you place casts its own shadows. Natural **Lumen Quartz** and **Staropal** crystals glow faintly where they grow, which makes them easier to spot in a dark cave.
 
 ## Stations
 
@@ -96,7 +110,7 @@ Farming turns found food into a renewable supply:
 
 1. **Till the soil.** Use a **Tiller** on Loose Loam, Rootsoil, or River Silt. Tilling needs freshwater within 4 blocks of the spot — or it consumes a Clean Water Flask (you keep the empty flask).
 2. **Plant a seed.** Use a seed on the tended soil: **Meadow Seed** or **Drygrass Seed** grows grain, **Berry Seed** grows a berrybush, and a **Reed Cutting** grows reedgrass.
-3. **Wait for it to grow.** Crops advance through visible growth stages, checked about once a minute. They grow best with light and moist soil — starved of either, growth crawls at a quarter speed.
+3. **Wait for it to grow.** Crops advance through visible growth stages, checked about once a minute. They grow best with light and moist soil — starved of either, growth crawls at a quarter speed. Light means any light: a Glowwick or Lumen Lamp beside a plot keeps it growing after dark, and a berrybush or reedgrass planted right next to a natural **Lumen Quartz** cluster will grow underground — grain is hungrier for light and needs the sky.
 4. **Harvest with a Sickle.** Fully grown crops give the best yields, and mature grain and berrybushes return seeds so you can replant. The Sickle's double-roll bonus applies to every plant harvest.
 
 Seeds come from the world too: digging turf occasionally turns up seeds, cutting Leafmoss can shake loose a Meadow Seed, and wild berrybushes regrow their berries about two in-game days after picking.

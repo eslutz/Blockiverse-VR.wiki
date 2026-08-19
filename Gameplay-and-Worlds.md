@@ -62,9 +62,22 @@ The texture set is saved with the world, so it looks the same every time you loa
 
 ## Day and Night
 
-A full day/night cycle lasts **20 real-world minutes**. The sun rises on one horizon, arcs overhead, and sets on the opposite horizon; nights get properly dark, which is where campfires, torchbuds, and lumen lamps come in — light-giving blocks cast real light. The soundtrack follows the clock too, with different music for day, night, and the deep caves.
+A full day/night cycle lasts **20 real-world minutes**. The sun rises on one horizon, arcs overhead, and sets on the opposite horizon, and the moon takes over the sky for the night. The soundtrack follows the clock too, with different music for day, night, and the deep caves.
+
+Nights are dark but not blind: moonlight keeps the open world navigable, and how bright it is depends on the moon's phase. The moon cycles through **eight phases over eight in-game days** — a full moon lights the night at roughly a quarter of full daylight, and a new moon at about a fifteenth — so some nights are far darker than others. Open sky at night still reads clearly as night, with the landscape washed cool and blue.
 
 In creative worlds, you don't have to wait for sunrise — the Creative Tools screen can set the time of day directly, speed the cycle up or slow it down, or pause it entirely.
+
+## Light and Dark
+
+Light behaves like light:
+
+- **Light-giving blocks cast real light.** A placed **Glowwick** (the handcraft torch), **Lumen Lamp**, **Campfire**, or **Spark Flare** throws a pool of light onto everything around it, with brighter blocks reaching further — a Glowwick reaches about nine blocks, a Lumen Lamp fourteen. Molten **Emberflow** glows in the deep caves, and the natural **Lumen Quartz** and **Staropal** crystals you mine give off a faint glow of their own.
+- **Light does not pass through solid blocks.** A torch on the far side of a wall, or on the surface above you, does nothing for the room you're in. Underground, the only light is what reaches you through an opening or what you bring with you.
+- **Caves and sealed rooms are dark.** Walk into a tunnel and the daylight fades over the first dozen blocks until there's none left; a room with no window and no light source is black until you place something that glows.
+- **Everything casts shadows.** The sun and moon throw shadows across the terrain and anything you build, and a nearby placed light casts its own. Shadows are kept short-range so the game stays smooth on the headset.
+
+See the [[Survival Guide|Survival-Guide]] for how to craft lights.
 
 ## Weather
 

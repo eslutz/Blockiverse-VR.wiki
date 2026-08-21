@@ -123,6 +123,12 @@ Three fluids flow through the world, and each matters to survival:
 - **Brine** is the salty water of dune coasts and salt basins. You can't drink it — but a bucket of brine boiled at a Campfire yields **Brightsalt ×3**, the seasoning that goes into Trail Rations.
 - **Emberflow** is the slow, glowing molten fluid pooled in the deepest caves. It lights the dark and it will hurt you: any contact burns, and it scorches away nearby wood and leaves. Approach with stone underfoot and freshwater in hand.
 
+**Fluids are not floors.** You fall into water rather than standing on it. Water is see-through now, with a surface that moves, so you can see what you're dropping into — and falling into freshwater or brine breaks your fall and costs you no impact damage. Emberflow doesn't, on top of the burn.
+
+**Swimming.** Once you're deep enough that your chest is under, you're swimming: hold jump to rise, hold crouch to sink, and push the support stick to swim along. **Let go and you sink** — staying at the surface is something you do, not somewhere you rest, so keep an eye on how far you are from a bank. If you'd rather float in place, turn off **Settings → Comfort → Sink When Not Swimming** and you'll hold your depth exactly whenever you're not pressing anything. Shallow water is just walking: if only your feet are wet, nothing changes. Emberflow pulls you down more slowly than water does, but it does pull you down, and it burns the whole time — hold jump and get out.
+
+**Under the surface.** Put your head under and the view closes in: freshwater goes blue-green and hazy, brine murkier still, and emberflow leaves you looking at almost nothing but glowing orange. Menus and your vitals stay readable underwater, so you can always pause and get your bearings.
+
 **Buckets** carry fluids: craft an **Empty Bucket** (Rosycopper Bar ×3 at the Build Table), squeeze the use grip on a water or brine source to fill it, and use it again to pour the fluid back out into the world. Buckets used in crafting always come back empty. The **Water Flask** chain feeds drinking: fire flasks at the Clay Kiln from glass, then combine a flask with a bucket of freshwater at a Campfire for a Clean Water Flask.
 
 ## Exploring: Structures and Loot

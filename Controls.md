@@ -9,12 +9,12 @@ Blockiverse VR is played with both Quest Touch controllers, and every control ha
 | Support stick | Move |
 | Support stick click | Sprint (quick click toggles it; hold to sprint only while held) |
 | Dominant stick | Snap turn |
-| Dominant stick click | Crouch |
+| Dominant stick click | Crouch — hold to swim down |
 | Either stick — hold up | Teleport aim; release to land |
 | Dominant trigger | Press menu buttons / break blocks |
 | Dominant grip | Place blocks / use |
 | Support grip | Open the blocks menu |
-| Dominant primary button (bottom face button, A or X) | Jump — double-tap to toggle flight in Creative |
+| Dominant primary button (bottom face button, A or X) | Jump — hold to swim up; double-tap to toggle flight in Creative |
 | Dominant secondary button (top face button, B or Y) | Toggle block editing on/off |
 | Menu button | Pause the game (inside menus: go back one screen) |
 
@@ -25,6 +25,17 @@ Blockiverse VR is played with both Quest Touch controllers, and every control ha
 - **Jump** — press the dominant primary button (the bottom face button on that controller).
 - **Crouch** — click the dominant stick. A quick click toggles crouch on or off; press and hold to crouch only while you're holding it (the same pattern as sprint). Crouching shrinks you to one block tall, so you can get through one-block gaps, and lowers your view to match.
 - **How tall am I?** By default every player is the same size — two blocks standing, one block crouched — so the same openings fit everyone. Turn on **Settings → Comfort → Use My Real Height** to play at your actual height instead: tall players then have to duck or crouch where shorter players walk right through.
+
+## Swimming
+
+Water is not a floor — you fall into it, and once you're in deep enough that your chest is under, you start swimming.
+
+- **Rise** — hold the jump button. This works in **both** locomotion modes, including Teleport.
+- **Sink** — hold crouch (dominant stick click). Underwater it means "go down" and nothing else, so it doesn't shrink you.
+- **Swim along** — push the support stick, same as walking, a little slower than on land.
+- **Let go and you sink.** Staying at the surface is something you do, not somewhere you rest. If you'd rather float in place, turn off **Settings → Comfort → Sink When Not Swimming** and you'll hold your depth exactly whenever you're not pressing anything.
+- **Shallow water is just walking.** If only your feet are wet you keep walking normally, so puddles and the step at a shoreline behave the way you'd expect.
+- **Emberflow** is thicker than water: it pulls you down more slowly, but it does pull you down, and it burns the whole time. Hold jump and get out.
 
 ## Looking and Turning
 

@@ -33,6 +33,16 @@ selected.
 
 Once connected, you are placed into the host's world automatically. The status light on the screen turns green while you are connected.
 
+Everyone is told when someone arrives or leaves: a short sound plays and a message appears on
+screen. This works the same way from every seat — as a guest you hear the other guests come and
+go, not only your own connection. Players who were already in the world when you joined do not
+announce themselves as arrivals, but you are told when they leave.
+
+Two things deliberately stay quiet. A headset that is refused at the door (see
+[Troubleshooting](#troubleshooting)) never counts as having joined, so nothing announces it
+arriving or leaving. And when the host stops the session, nobody is announced as leaving — the
+world closed, which is one event, rather than each player departing in turn.
+
 To get back into a session you were just in, use **Reconnect** — it reuses the last address you joined so you don't have to retype it.
 
 ## The Host Owns the World

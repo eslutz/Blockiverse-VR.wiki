@@ -75,7 +75,7 @@ Light behaves like light:
 - **Light-giving blocks cast real light.** A placed **Glowwick** (the handcraft torch), **Lumen Lamp**, **Campfire**, or **Spark Flare** throws a pool of light onto everything around it, with brighter blocks reaching further — a Glowwick reaches about nine blocks, a Lumen Lamp fourteen. Molten **Emberflow** glows in the deep caves, and the natural **Lumen Quartz** and **Staropal** crystals you mine give off a faint glow of their own.
 - **Light does not pass through solid blocks.** A torch on the far side of a wall, or on the surface above you, does nothing for the room you're in. Underground, the only light is what reaches you through an opening or what you bring with you.
 - **Caves and sealed rooms are dark.** Walk into a tunnel and the daylight fades over the first dozen blocks until there's none left; a room with no window and no light source is black until you place something that glows.
-- **Everything casts shadows.** The sun and moon throw shadows across the terrain and anything you build, and a nearby placed light casts its own. Shadows are kept short-range so the game stays smooth on the headset.
+- **Everything casts shadows.** The sun and moon throw shadows across the terrain and anything you build, and the nearest placed light casts its own — tracing the real shape of whatever stands in its way rather than the edges of the blocks around it. Shadows are kept short-range so the game stays smooth on the headset.
 
 See the [[Survival Guide|Survival-Guide]] for how to craft lights.
 

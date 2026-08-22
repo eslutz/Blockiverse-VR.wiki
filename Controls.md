@@ -36,6 +36,7 @@ Water is not a floor — you fall into it, and once you're in deep enough that y
 - **Let go and you sink.** Staying at the surface is something you do, not somewhere you rest. If you'd rather float in place, turn off **Settings → Comfort → Sink When Not Swimming** and you'll hold your depth exactly whenever you're not pressing anything.
 - **Shallow water is just walking.** If only your feet are wet you keep walking normally, so puddles and the step at a shoreline behave the way you'd expect.
 - **Emberflow** is thicker than water: it pulls you down more slowly, but it does pull you down, and it burns the whole time. Hold jump and get out.
+- **You can hear all of it.** Going in splashes, and the harder you land the bigger the splash. Once your head is under, the world outside goes muffled and you hear the water around you instead; it clears the moment you surface. Swimming along has its own stroke, and wading in the shallows just sounds like footsteps in water. Emberflow stays silent on all of this — it is not water and does not pretend to be.
 
 ## Looking and Turning
 

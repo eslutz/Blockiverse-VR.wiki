@@ -102,7 +102,9 @@ VR comfort is personal, so Blockiverse VR shows you these options before you eve
 - **UI Scale** makes the menus larger or smaller.
 - **Use My Real Height** (off by default) changes how big you are in the world. Off, everyone is the same size — two blocks tall standing, one block crouched — so the same gaps fit every player. On, your real height decides where you fit: if you're tall you'll need to duck or crouch to get through spaces a shorter player walks straight into.
 
-The Settings menu also has an **Audio** panel (volume sliders for effects, UI, weather, and music, plus haptic strength, mute, and reduced-flash and reduced-particle options) and the read-only **Controls** reference.
+The Settings menu also has an **Audio & Feedback** panel and the read-only **Controls** reference. The audio panel has volume sliders for master, effects, UI, weather, and music, a haptic strength slider, and toggles for Mute All, Haptics, Reduced Flash, Reduced Particles, and **Classic Block Sounds**.
+
+**Classic Block Sounds** is off by default. Turn it on and breaking and placing blocks go back to the original sounds Blockiverse shipped with, for every block type — everything else keeps the current audio. It's there for nostalgia, and it stays set between sessions.
 
 ## Where to Next
 

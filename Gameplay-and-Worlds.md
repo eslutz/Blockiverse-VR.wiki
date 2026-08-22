@@ -62,7 +62,7 @@ The texture set is saved with the world, so it looks the same every time you loa
 
 ## Day and Night
 
-A full day/night cycle lasts **20 real-world minutes**. The sun rises on one horizon, arcs overhead, and sets on the opposite horizon, and the moon takes over the sky for the night. The soundtrack follows the clock too, with different music for day, night, and the deep caves.
+A full day/night cycle lasts **20 real-world minutes**. The sun rises on one horizon, arcs overhead, and sets on the opposite horizon, and the moon takes over the sky for the night. The soundtrack follows the clock too, with different music for day, night, and the deep caves, and so does the world around you — daytime meadow birds and insects give way to a night bed, and underground both are replaced by cave ambience.
 
 Nights are dark but not blind: moonlight keeps the open world navigable, and how bright it is depends on the moon's phase. The moon cycles through **eight phases over eight in-game days** — a full moon lights the night at roughly a quarter of full daylight, and a new moon at about a fifteenth — so some nights are far darker than others. Open sky at night still reads clearly as night, with the landscape washed cool and blue.
 
@@ -86,8 +86,34 @@ Weather shifts on its own as you play, moving between ten conditions: Clear, Par
 Weather isn't just scenery:
 
 - Cloud cover, rain, and storms dim the world and thicken the fog.
-- Thunderstorms throw down real lightning strikes that scorch what they hit — turf chars and foliage burns away.
+- The same storm can be rain where you're standing and snow on the peak above you — what falls depends on how cold that particular spot is, not on the sky as a whole.
 - In the tundra, snowfall piles up a snow layer on open ground, and it melts away again under clear skies.
+
+### Thunderstorms
+
+Thunderstorms are worth stopping to watch.
+
+Bolts come down at **varying distances**. Some land close enough to fill your view; others are thin
+silhouettes far off toward the horizon. Three things tell you how far away a strike was, and they
+agree with each other:
+
+- **The bolt itself** — closer strikes are bigger and brighter.
+- **The flash** — a nearby strike washes out the whole sky for an instant; a distant one gives no
+  flash at all.
+- **The thunder** — this is the clearest cue. A close strike cracks almost immediately; a distant
+  one takes a couple of seconds to reach you, and arrives quieter. If the sound seems late, that
+  isn't lag — that's how far away the lightning was.
+
+**No two storms are the same.** Each one has its own temperament: some grumble along with the
+occasional distant strike, others are genuinely violent. Storms also build, peak, and taper rather
+than firing at a steady rate, so a long storm surges and lulls.
+
+**Lightning can't hurt you.** It's atmospheric — it won't damage you, your buildings, or anything
+else. It does leave a mark where it lands: meadow turf chars to dry turf, and leafmoss burns away.
+It never strikes near your spawn point, and never right on top of you or another player.
+
+If flashing light is a problem for you, **Reduced Flash** in Settings turns off both the bolt and
+the sky flash. You'll still hear the thunder, so you still know a storm is happening.
 
 In creative worlds, the Creative Tools screen lets you cycle the weather through every condition on demand.
 

@@ -6,7 +6,7 @@ Blockiverse VR is in pre-release testing. It is not on the Meta Horizon Store ye
 
 These are known, intentional limits of the current build — not bugs:
 
-- **Multiplayer is local network only.** Co-op supports two players — you plus one friend — on the same Wi-Fi network, joining by the host's IP address. There is no online matchmaking and no cloud-hosted worlds yet. See [[Multiplayer]] for setup.
+- **Multiplayer is local network only.** Co-op supports two players — you plus one friend — on the same Wi-Fi network. Sessions on your network are listed automatically, and you can still join by typing the host's address if your router blocks that. There is no online matchmaking and no cloud-hosted worlds yet. See [[Multiplayer]] for setup.
 - **The co-op world is its own save.** Hosting a session uses a dedicated multiplayer world. You can't host one of your single-player saves for a friend yet.
 - **No in-app voice or text chat.** Use Meta Quest party chat to talk while playing together.
 - **Worlds have borders.** Every world is generated at a fixed size — terrain doesn't stretch on forever.

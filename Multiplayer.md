@@ -15,17 +15,23 @@ Sessions hold exactly two players: the host and one guest. Anyone who tries to j
 1. From the title menu, select **LAN Multiplayer**.
 2. Select **Host**.
 3. The status line changes to **"Hosting LAN session. Join at &lt;address&gt;:7777."** — that address is your headset's address on your Wi-Fi network. (If your headset has more than one network connection, more than one address is listed; any of them works.)
-4. Tell your friend the address. They type it on their headset to join.
+4. Your session is announced on the network, so your friend should see it appear in their list without you reading the address out. If it does not show up, tell them the address and they can type it instead.
 
 The first time you host, the game creates a fresh survival world just for multiplayer. It is saved separately from your single-player worlds and comes back every time you host, so your co-op progress builds up across sessions.
 
 ## Joining a Session
 
 1. From the title menu, select **LAN Multiplayer**.
-2. Tap the **Host LAN IP** field and type the address shown on the host's screen. You only need the address itself — the connection port is handled automatically.
-3. Select **Join**.
+2. Sessions found on your network are listed on the screen, showing the host's headset name and how many players are in. Select one to join it.
+3. If nothing is listed, tap the **Host LAN IP** field, type the address shown on the host's screen, and select **Join**. You only need the address itself — the connection port is handled automatically.
 
-There is no automatic session discovery, so you always need the host's address. Once connected, you are placed into the host's world automatically. The status light on the screen turns green while you are connected.
+The list updates while the LAN Multiplayer screen is open and clears out sessions that stop
+being announced. Some Wi-Fi routers block headsets from seeing each other's announcements (often
+called "client isolation" or "AP isolation"); on those networks the list stays empty and typing
+the host's address still works normally. A session that is already full is shown but cannot be
+selected.
+
+Once connected, you are placed into the host's world automatically. The status light on the screen turns green while you are connected.
 
 To get back into a session you were just in, use **Reconnect** — it reuses the last address you joined so you don't have to retype it.
 
@@ -64,7 +70,11 @@ In the world, you see each other as your Meta avatars when they are available; o
 |---|---|
 | "Unable to reach LAN session..." | Check that both headsets are on the same Wi-Fi network, that the host has already selected **Host**, and that the address was typed exactly as shown on the host's screen. |
 | "LAN session ended because the host disconnected." | The host closed the game or lost connection. When they are hosting again, use **Reconnect**. |
-| Join is refused | The session may already be full (two players), or the two headsets are running incompatible versions of the game — update both to the latest version. |
+| "The LAN session is full." | Two players are already in. Try again when someone leaves. |
+| "The host is running a different version of Blockiverse VR." | Update both headsets to the same version. The game refuses mismatched builds at the door rather than letting the two worlds drift apart during play. |
+| A message about blocks, items, or recipes not matching | Same cause as above — the two headsets are running different versions. Update both. |
+| "The host refused the join request." | Check that both headsets are on the same Wi-Fi network and running the same build. |
+| No sessions listed | Your router may block headsets from seeing each other's announcements. Type the host's address into the **Host LAN IP** field instead. |
 
 Still stuck? See [[Known Issues and Support|Known-Issues-and-Support]].
 

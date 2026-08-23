@@ -23,7 +23,7 @@ The first time you host, the game creates a fresh survival world just for multip
 
 1. From the title menu, select **LAN Multiplayer**.
 2. Sessions found on your network are listed on the screen, showing the host's headset name and how many players are in. Select one to join it.
-3. If nothing is listed, tap the **Host LAN IP** field, type the address shown on the host's screen, and select **Join**. You only need the address itself — the connection port is handled automatically.
+3. If nothing is listed, tap the **Host LAN IP** field, type the address shown on the host's screen, and select **Join**. You only need the address itself — the connection port is handled automatically. (To reach a server on a non-standard port, type `address:port`.)
 
 The list updates while the LAN Multiplayer screen is open and clears out sessions that stop
 being announced. Some Wi-Fi routers block headsets from seeing each other's announcements (often
@@ -44,6 +44,27 @@ arriving or leaving. And when the host stops the session, nobody is announced as
 world closed, which is one event, rather than each player departing in turn.
 
 To get back into a session you were just in, use **Reconnect** — it reuses the last address you joined so you don't have to retype it.
+
+## Joining a Dedicated Server
+
+Someone in your group can run a **dedicated Blockiverse server** on a computer, so the world stays
+up even when nobody is wearing a headset and players outside your Wi-Fi network can join. Joining
+one works exactly like joining a LAN session: type the address the server's operator gives you
+(add `:port` if they give you one) and select **Join**. Servers you join successfully are
+remembered, most recent first, so you only type an address once.
+
+Three extra controls on the LAN Multiplayer screen exist for servers:
+
+- **Server password** — some servers require one. Type it once; after a successful join it is
+  remembered for that server. If a join fails with a message about the server password, ask the
+  operator for the current one.
+- **Encrypted** — turn this on if the operator says their server uses encryption. The connection
+  will not work with the switch in the wrong position, so follow what the operator tells you.
+- Some servers also verify your Meta account when you join. There is nothing to set up on your
+  side — if the server cannot verify you, it will say so.
+
+The server must run the **same version** of Blockiverse VR as your headset, just like a host. If
+you want to run a server yourself, the operator guide ships with the server download.
 
 ## The Host Owns the World
 
@@ -84,6 +105,8 @@ In the world, you see each other as your Meta avatars when they are available; o
 | "The host is running a different version of Blockiverse VR." | Update both headsets to the same version. The game refuses mismatched builds at the door rather than letting the two worlds drift apart during play. |
 | A message about blocks, items, or recipes not matching | Same cause as above — the two headsets are running different versions. Update both. |
 | "The host refused the join request." | Check that both headsets are on the same Wi-Fi network and running the same build. |
+| A message about the server password | The server requires a password, or the one remembered for it has changed. Type the current one into **Server password** and join again. |
+| Joining an internet server never connects | Check the address and port with the operator, and check the **Encrypted** switch matches what they told you. |
 | No sessions listed | Your router may block headsets from seeing each other's announcements. Type the host's address into the **Host LAN IP** field instead. |
 
 Still stuck? See [[Known Issues and Support|Known-Issues-and-Support]].

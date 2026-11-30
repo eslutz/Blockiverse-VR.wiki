@@ -60,7 +60,7 @@ so you never have to remember which button is which — only whether you're hold
 - **Break** — pull the dominant trigger. You'll see just the pointer ray.
 - **Place / use** — hold the dominant grip, then pull the trigger. While the grip is held a
   highlight appears showing exactly what will happen: the cell a block will go into, or the block
-  a tool will act on (stripping a log with a Feller, tilling soil). No highlight means the held
+  a tool will act on (stripping a log with an Axe, tilling soil). No highlight means the held
   item has nothing to do there.
 - **Prefer a toggle?** Turn on **Settings → Comfort → Grip Toggles Place Mode** and the grip
   switches between breaking and placing on each press instead of needing to be held — useful when

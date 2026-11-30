@@ -39,7 +39,7 @@ How long it takes depends on the block and what you're holding:
 
 - **Harder blocks take longer.** Leaves fall apart in a moment; deep stone takes real work.
 - **The right tool class matters.** Using the wrong kind of tool (or your bare hands on stone) is roughly four times slower and wears the tool faster.
-- **Tool tier matters more.** Ores and other resource nodes need a high enough tool tier — with too weak a tool the block eventually breaks, but a resource node gives you **nothing**. Mine coal with at least a Flint Delver, iron with at least a Rosycopper Delver, and so on down the ladder below.
+- **Tool tier matters more.** Ores and other resource nodes need a high enough tool tier — with too weak a tool the block eventually breaks, but a resource node gives you **nothing**. Mine coal with at least a Flint Pickaxe, iron with at least a Rosycopper Pickaxe, and so on down the ladder below.
 - **Full inventory blocks the harvest.** If the drops wouldn't fit, the attempt is rejected immediately so you know to make room first.
 
 If your drops ever land on the ground (for example, loot overflowing a full inventory), walk near them to scoop them up. Ground items disappear after 10 minutes, and something another player just dropped is reserved for them for a few seconds.
@@ -50,12 +50,12 @@ There are seven tool classes. Each is best at its own job — you can get by wit
 
 | Tool | Best for | Extras |
 |---|---|---|
-| **Delver** | Stone, ores, crystals | Required tiers unlock deeper ores |
+| **Pickaxe** | Stone, ores, crystals | Required tiers unlock deeper ores |
 | **Spade** | Soil, sand, clay, snow | Fastest digger |
-| **Feller** | Logs, planks, woody blocks | Use it on a log to strip it into Smooth Branchwood |
+| **Axe** | Logs, planks, woody blocks | Use it on a log to strip it into Smooth Branchwood |
 | **Sickle** | Plants, crops, leaves | Rolls plant drops twice and keeps the better result |
 | **Mallet** | Crafted blocks, furniture, stations | Takes placed stations and containers back down |
-| **Carver** | Resin and fine cutting | Needed for the full yield from Resin Knots |
+| **Knife** | Resin and fine cutting | Needed for the full yield from Resin Knots |
 | **Tiller** | Farming | Turns soil into farmland — see [Farming](#farming) |
 
 Tools come in seven material tiers, from **Reedwood** and **Knapped Flint** through **Rosycopper**, **Bronze**, **Ironroot**, and **Deepsteel**, up to **Starforged**. Each tier mines faster, lasts far longer, and unlocks tougher blocks — roughly: Flint opens up coal, copper, and tin; Rosycopper opens iron and glowing quartz; Bronze opens sunmetal; Ironroot opens the deepest stone and umbralite; Deepsteel opens staropal, and Starforged tools chew through everything.

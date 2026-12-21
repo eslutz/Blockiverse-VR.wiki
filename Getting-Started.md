@@ -46,15 +46,15 @@ Pick **New World** from the title menu. Every option can be left alone for a per
 | Option | Choices | Notes |
 |---|---|---|
 | **World Name** | Anything you like | Opens the headset keyboard. Can't be empty. |
-| **Seed** | Any number or text | A fresh random seed is filled in each time. Type a number (opens the number pad) or any text — the same seed always builds the same world, so share seeds with friends. |
+| **Seed** | Any number or text | Keep the random seed or type one. Share it with friends using the same build and preset to start on the same map. |
 | **Game Mode** | Survival, Creative | Survival makes you mine, craft, and stay alive; Creative gives you the full block catalog and flight. See [[Gameplay and Worlds|Gameplay-and-Worlds]]. |
 | **Difficulty** | Easy, Normal, Hard | How forgiving survival is. |
-| **World Size** | Small (128x128), Medium (192x192) | Worlds are bounded, not infinite. |
-| **World Preset** | Survival Terrain, Flat Builder, Void Builder | Flat Builder and Void Builder are creative-only building canvases — survival worlds require Survival Terrain. |
-| **Starting Biome** | Balanced, Meadow, Pinewild, Wetland, Drybrush, Dunes, Tundra, Highlands | Where you'd like to spawn. Balanced lets the world decide. |
+| **World Preset** | Survival Terrain, Flat Builder | Choose Survival Terrain for Survival. In Creative you can also choose Flat Builder. |
 | **Texture Set** | Enhanced, AI Simplified, AI, Original | The block art style. Saved with the world, so it looks the same every time you load it. |
 
 Press **Create World** and you'll be standing in your new world moments later. If you chose survival mode, the [[Survival Guide|Survival-Guide]] is a good next read.
+
+Survival Terrain loads as you explore. Flat Builder has a fixed size. There is no size setting. If an earlier world layout prevents you from loading a save, create a new world under a different name. Keep the old save if you want to revisit it with its original build. See [[Gameplay and Worlds|Gameplay-and-Worlds]].
 
 ## Saving, Continuing, and Loading
 

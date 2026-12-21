@@ -8,7 +8,7 @@ Blockiverse VR supports two-player co-op over your local Wi-Fi network. One play
 - The **same version** of Blockiverse VR on both headsets — a headset running an incompatible version of the game is refused when it tries to join
 - Optionally, a Meta Quest **party chat** for voice — see [Voice Chat](#voice-chat)
 
-Sessions hold exactly two players: the host and one guest. Anyone who tries to join a full session is turned away.
+Headset-hosted LAN sessions hold two players, the host and one guest. A dedicated server has its own player limit.
 
 ## Hosting a Session
 
@@ -19,7 +19,11 @@ Sessions hold exactly two players: the host and one guest. Anyone who tries to j
 
 The first time you host, the game creates a fresh survival world just for multiplayer. It is saved separately from your single-player worlds and comes back every time you host, so your co-op progress builds up across sessions.
 
+If the host's world uses an older layout, choose **New World** to start a separate co-op save, or **Cancel** to leave without hosting. The original stays on the host's headset. Future hosting sessions resume the new save. Everyone should use the same game version. Dedicated server operators should keep the old world directory and choose a new one in the server configuration.
+
 ## Joining a Session
+
+Both players may see a loading screen while the game prepares the terrain. Movement and editing become available when the HUD appears.
 
 1. From the title menu, select **LAN Multiplayer**.
 2. Sessions found on your network are listed on the screen, showing the host's headset name and how many players are in. Select one to join it.
@@ -46,6 +50,8 @@ world closed, which is one event, rather than each player departing in turn.
 To get back into a session you were just in, use **Reconnect** — it reuses the last address you joined so you don't have to retype it.
 
 ## Joining a Dedicated Server
+
+If a server reports an earlier world layout, the operator should keep the old directory intact and set `world.dir` to a new, empty location before starting the server. Guests can rejoin when the new world is ready.
 
 Someone in your group can run a **dedicated Blockiverse server** on a computer, so the world stays
 up even when nobody is wearing a headset and players outside your Wi-Fi network can join. Joining
@@ -101,7 +107,7 @@ In the world, you see each other as your Meta avatars when they are available; o
 |---|---|
 | "Unable to reach LAN session..." | Check that both headsets are on the same Wi-Fi network, that the host has already selected **Host**, and that the address was typed exactly as shown on the host's screen. |
 | "LAN session ended because the host disconnected." | The host closed the game or lost connection. When they are hosting again, use **Reconnect**. |
-| "The LAN session is full." | Two players are already in. Try again when someone leaves. |
+| "The LAN session is full." | The session has reached its player limit. Try again when someone leaves. |
 | "The host is running a different version of Blockiverse VR." | Update both headsets to the same version. The game refuses mismatched builds at the door rather than letting the two worlds drift apart during play. |
 | A message about blocks, items, or recipes not matching | Same cause as above — the two headsets are running different versions. Update both. |
 | "The host refused the join request." | Check that both headsets are on the same Wi-Fi network and running the same build. |

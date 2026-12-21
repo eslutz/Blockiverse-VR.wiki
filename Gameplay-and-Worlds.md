@@ -24,7 +24,7 @@ Survival mode makes you earn every block: mine with the right tool, manage healt
 
 A couple of boundaries between the modes:
 
-- Survival worlds require the **Survival Terrain** preset — the Flat Builder and Void Builder presets are creative-only building canvases.
+- Survival worlds require the **Survival Terrain** preset. Flat Builder is available in Creative.
 - LAN co-op plays in its own shared world, which runs in survival mode — see [[Multiplayer|Multiplayer]].
 
 ## World Presets
@@ -35,9 +35,8 @@ The **World Preset** selector on the New World screen decides what kind of world
 |---|---|
 | **Survival Terrain** | The full generated world: seven biomes (Meadow, Pinewild, Wetland, Drybrush, Dunes, Tundra, Highlands), caves, lakes and seas, ore veins, vegetation, and rare structures. The only preset survival worlds can use — and a great creative canvas too, if you want scenery. |
 | **Flat Builder** | A perfectly flat meadow: a turf surface over a few layers of soil with stone beneath. No caves, no water, no plants — just a clean slate. Creative only. |
-| **Void Builder** | Open sky and a 16×16 stone platform at spawn. Nothing else generates (though weather still rolls through). Creative only. |
 
-Worlds are bounded, not infinite: **Small** is 128×128 blocks and **Medium** is 192×192. Survival Terrain worlds are 128 blocks tall; the Flat Builder and Void Builder canvases are 64.
+New single-player worlds start with a 384 × 384 block area. On **Survival Terrain**, you can keep walking beyond it. Terrain loads as you travel, up to 8,192 blocks from the center along each horizontal axis. Watch for a warning as you approach the outer limit. **Flat Builder** stays within the starting area.
 
 ## Seeds: Same Seed, Same World
 
@@ -45,7 +44,7 @@ Every world is built from its seed, and generation is fully deterministic:
 
 - The New World screen fills in a fresh random seed each time. Keep it, or enter your own.
 - A number is used exactly as typed (the headset number pad opens for numeric seeds). Any other text — a name, a phrase — is turned into a number in a stable way, so `my cozy valley` builds the same world on every headset, every time.
-- The **same seed with the same world size and preset always produces the same world**, down to the biomes, caves, ores, plants, and structures. Found a great world? Share the seed with a friend and they can generate it themselves.
+- Share your seed, preset and game version to let a friend start on the same map. Updates can change the landscape and move towns, even with the same seed.
 
 Rumor has it at least one special seed generates a world of its own. Happy hunting.
 
@@ -118,6 +117,10 @@ the sky flash. You'll still hear the thunder, so you still know a storm is happe
 In creative worlds, the Creative Tools screen lets you cycle the weather through every condition on demand.
 
 ## Your Worlds and Saves
+
+**Coming from an older Alpha?** Survival Terrain saves from before Alpha 52 use an earlier layout. If your save cannot open, choose **New World** and give it a different name. The original stays on your headset. The game does not move your buildings or residents to the new map. This applies to Creative worlds built on Survival Terrain too. Compatible saves, including Flat Builder worlds, can still open.
+
+If you already saved an older world in Alpha 52, the game may no longer recognize its original layout. If buildings or towns look misplaced, keep that save and start a new world.
 
 Worlds are saved on your headset as named slots, and saving mostly takes care of itself:
 

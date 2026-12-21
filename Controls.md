@@ -69,6 +69,8 @@ so you never have to remember which button is which — only whether you're hold
 
 Block editing is also suppressed automatically whenever your pointer is over a menu — clicking a button will never break the block behind it.
 
+In Survival, aim the dot at a nearby resident and pull the trigger to inspect them. You can also hold the grip and use the trigger. A menu or a collectible in the way gets priority. The dot still marks your target with the beam turned off. If a conversation ends when danger or bad weather arrives, move to safety and try again. Stay close and keep the resident in sight.
+
 ## Your Hotbar
 
 In Survival, a row of ten slots sits low in your view — these are the same ten slots at the start of your inventory, and whichever one is highlighted is what your dominant hand places, uses, or harvests with.

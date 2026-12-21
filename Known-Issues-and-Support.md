@@ -6,16 +6,21 @@ Blockiverse VR is in pre-release testing. It is not on the Meta Horizon Store ye
 
 These are known, intentional limits of the current build — not bugs:
 
-- **Multiplayer is local network only.** Co-op supports two players — you plus one friend — on the same Wi-Fi network. Sessions on your network are listed automatically, and you can still join by typing the host's address if your router blocks that. There is no online matchmaking and no cloud-hosted worlds yet. See [[Multiplayer]] for setup.
+- **Multiplayer requires a host.** Two headsets can play together on the same network. A group can also join a self-hosted dedicated server running the same game version. There is no public matchmaking. See [[Multiplayer]] for setup.
 - **The co-op world is its own save.** Hosting a session uses a dedicated multiplayer world. You can't host one of your single-player saves for a friend yet.
 - **No in-app voice or text chat.** Use Meta Quest party chat to talk while playing together.
-- **Worlds have borders.** Every world is generated at a fixed size — terrain doesn't stretch on forever.
-- **Older test saves may stop loading.** While the game is pre-release, a save-format change can make worlds from earlier test builds unloadable. The game refuses an old save with a clear error rather than trying to convert it.
+- **Worlds have borders.** Survival Terrain loads as you travel and warns you near the outer limit. Flat Builder has a fixed border.
+- **Earlier Survival Terrain saves need a fresh world.** Keep your old save and create a new one if the layout has changed. A world saved again in Alpha 52 can lose the information needed to spot an older map. See [[Gameplay and Worlds|Gameplay-and-Worlds]] for details.
 - **Controllers are required.** Playing with hand tracking alone isn't supported in this release.
 
 ## Recently Fixed
 
 Highlights from the latest test builds:
+
+- Connected guests keep their resident progress and pets during a tracking interruption, even when the host has many past visitors.
+- Both halves of beds and persistent leaves survive crossing into newly loaded areas or joining a session late.
+- Partly used Spark Flares burn down after you return. Rain, snow, lightning, waterfall effects and nearby lamps work across terrain boundaries.
+- Switching hands restores the pointer dot. Aiming at a resident's shoulder selects the same target the dot shows.
 
 - **Menus are much more stable on Quest.** All menus were rebuilt as in-world panels, fixing a string of display and interaction problems — including the controller menu ray misbehaving and typing on the system keyboard landing in the wrong field.
 - **The pause menu behaves again.** The Creative Tools entry opens its screen once more, and Return to Title now saves your world and takes you back to the title screen instead of closing the game.
